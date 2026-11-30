@@ -1,0 +1,266 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Nursing Atelier | Elizabeth Ayinzat</title>
+<meta name="description" content="The professional nursing portfolio of Elizabeth Ayinzat. Nursing, professional growth and clinical practice.">
+
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --cream: #f8f5ef;
+  --dark: #292820;
+  --gold: #ad9160;
+  --muted: #77746b;
+  --white: #fff;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  background: var(--cream);
+  color: var(--dark);
+  font-family: 'DM Sans', sans-serif;
+  line-height: 1.7;
+}
+header {
+  padding: 25px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #e8e0d3;
+}
+.logo {
+  font-family: 'Playfair Display', serif;
+  font-size: 23px;
+  letter-spacing: 1px;
+}
+.logo span { color: var(--gold); }
+nav { display: flex; gap: 25px; }
+nav a {
+  color: var(--dark);
+  text-decoration: none;
+  font-size: 12px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+nav a:hover { color: var(--gold); }
+.hero {
+  min-height: 650px;
+  padding: 100px 10%;
+  display: flex;
+  align-items: center;
+  background: linear-gradient(110deg, #f8f5ef 55%, #e9e0d2 55%);
+}
+.hero-content { max-width: 720px; }
+.eyebrow {
+  color: var(--gold);
+  text-transform: uppercase;
+  letter-spacing: 4px;
+  font-size: 11px;
+  font-weight: 600;
+}
+h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(48px, 7vw, 82px);
+  line-height: 1.12;
+  font-weight: 400;
+  margin: 25px 0;
+}
+h1 em { color: var(--gold); font-weight: 400; }
+.hero p { color: var(--muted); max-width: 520px; font-size: 16px; }
+.button {
+  display: inline-block;
+  margin-top: 32px;
+  background: var(--dark);
+  color: white;
+  padding: 14px 28px;
+  text-decoration: none;
+  font-size: 12px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+.button:hover { background: var(--gold); }
+section { padding: 95px 10%; }
+.section-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 43px;
+  font-weight: 400;
+  margin: 12px 0 25px;
+}
+.intro { max-width: 720px; color: var(--muted); }
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 65px;
+  align-items: center;
+}
+.about-panel {
+  background: #e9e0d2;
+  min-height: 340px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px;
+  text-align: center;
+}
+.about-panel span {
+  font-family: 'Playfair Display', serif;
+  font-size: 32px;
+  color: #76684f;
+}
+.skills { background: #eee9df; }
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+  margin-top: 40px;
+}
+.card {
+  background: var(--white);
+  padding: 32px 26px;
+  border: 1px solid #e8e0d3;
+}
+.card h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 22px;
+  font-weight: 400;
+  margin-bottom: 12px;
+}
+.card p { color: var(--muted); font-size: 14px; }
+.blog-card {
+  padding: 28px 0;
+  border-bottom: 1px solid #ded6c9;
+}
+.blog-card h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 24px;
+  font-weight: 400;
+}
+.blog-card p { color: var(--muted); margin-top: 8px; }
+.contact {
+  background: var(--dark);
+  color: var(--cream);
+  text-align: center;
+}
+.contact .intro { margin: auto; color: #d0c9bc; }
+.contact a { color: #d6bd8d; }
+footer {
+  padding: 25px 8%;
+  text-align: center;
+  color: var(--muted);
+  font-size: 12px;
+}
+@media(max-width: 700px) {
+  header { flex-direction: column; gap: 18px; }
+  nav { gap: 13px; flex-wrap: wrap; justify-content: center; }
+  nav a { font-size: 10px; }
+  .hero { min-height: 540px; padding: 75px 8%; background: var(--cream); }
+  section { padding: 70px 8%; }
+  .about-grid, .cards { grid-template-columns: 1fr; }
+  .section-title { font-size: 35px; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">The Nursing <span>Atelier.</span></div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#expertise">Expertise</a>
+    <a href="#blog">Journal</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="hero-content">
+    <div class="eyebrow">Nursing · Practice · Purpose</div>
+    <h1>Where clinical excellence meets <em>compassion.</em></h1>
+    <p>A professional portfolio and personal space exploring nursing practice, professional development and the art of compassionate care.</p>
+    <a href="#about" class="button">Discover my story</a>
+  </div>
+</section>
+
+<section id="about">
+  <div class="about-grid">
+    <div>
+      <div class="eyebrow">The person behind the practice</div>
+      <h2 class="section-title">A little about me.</h2>
+      <p class="intro">
+        I am Elizabeth Ayinzat, a Registered Adult Nurse with experience in trauma and orthopaedic nursing and perioperative practice.
+      </p>
+      <br>
+      <p class="intro">
+        My nursing journey has shaped my appreciation for clinical knowledge, teamwork, patient advocacy and the importance of delivering care with dignity.
+      </p>
+      <br>
+      <p class="intro">
+        The Nursing Atelier is a space to document my professional journey, share reflections and celebrate the continuous evolution of nursing.
+      </p>
+    </div>
+    <div class="about-panel">
+      <span>Care with purpose.<br>Practice with excellence.</span>
+    </div>
+  </div>
+</section>
+
+<section class="skills" id="expertise">
+  <div class="eyebrow">Professional practice</div>
+  <h2 class="section-title">Areas of experience.</h2>
+  <p class="intro">An overview of my nursing experience and professional interests.</p>
+  <div class="cards">
+    <div class="card">
+      <h3>Perioperative Nursing</h3>
+      <p>Operating theatre practice, patient safety, surgical preparation and perioperative care.</p>
+    </div>
+    <div class="card">
+      <h3>Trauma & Orthopaedics</h3>
+      <p>Experience in orthopaedic scrub nursing, including trauma and elective surgical procedures.</p>
+    </div>
+    <div class="card">
+      <h3>Professional Development</h3>
+      <p>Continuous learning, reflective practice, clinical competence and professional growth.</p>
+    </div>
+  </div>
+</section>
+
+<section id="blog">
+  <div class="eyebrow">Notes from the journey</div>
+  <h2 class="section-title">The Journal.</h2>
+  <p class="intro">A space for reflections, lessons and conversations about life and practice in nursing.</p>
+  <div class="blog-card">
+    <h3>The Art of Being a Nurse</h3>
+    <p>Exploring the balance between clinical knowledge, compassion and the human experience of care.</p>
+  </div>
+  <div class="blog-card">
+    <h3>Growing Through Practice</h3>
+    <p>Reflections on learning, confidence and professional development in nursing.</p>
+  </div>
+  <div class="blog-card">
+    <h3>Beyond the Scrubs</h3>
+    <p>Discovering identity, ambition and purpose beyond the clinical environment.</p>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="eyebrow">Let's connect</div>
+  <h2 class="section-title">Get in touch.</h2>
+  <p class="intro">For professional enquiries, collaborations and conversations about nursing.</p>
+  <a class="button" href="mailto:Betsyoluchi@gmail.com">Email Elizabeth</a>
+</section>
+</main>
+
+<footer>
+  © 2026 The Nursing Atelier · Elizabeth Ayinzat
+  <br>Created with purpose and passion for nursing.
+</footer>
+
+</body>
+</html>
